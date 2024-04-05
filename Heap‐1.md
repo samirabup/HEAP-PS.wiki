@@ -35,6 +35,9 @@
 <img width="1021" alt="35" src="https://github.com/samirabup/HEAP-PS/assets/130952241/c55ff8a0-ca96-4c13-8fc6-2bd5098f5c4c">
 <img width="1023" alt="36" src="https://github.com/samirabup/HEAP-PS/assets/130952241/4222a9be-eb4a-4231-b9fd-b350edde85e6">
 <img width="899" alt="37" src="https://github.com/samirabup/HEAP-PS/assets/130952241/b7fc4ea7-5bbc-45f7-86ce-7fd5867ae8f9">
+<img width="1034" alt="38" src="https://github.com/samirabup/HEAP-PS/assets/130952241/fb40f202-fa15-4066-96f5-ee9454454ede">
+<img width="1051" alt="39" src="https://github.com/samirabup/HEAP-PS/assets/130952241/8830dc45-9410-4093-b5a9-11916550721a">
+<img width="1021" alt="40" src="https://github.com/samirabup/HEAP-PS/assets/130952241/8f6c5641-bb5a-4dd0-90ad-6e0562047b9d">
 
 
 
